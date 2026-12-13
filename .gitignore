@@ -1,0 +1,32 @@
+# Ambientes virtuais
+venv/
+venv312/
+venv_linux/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Django
+staticfiles/
+local_settings.py
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# Certificados e chaves privadas
+*.key
+*.pem
+*.crt
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Editores
+.vscode/
+.idea/
